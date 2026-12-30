@@ -6,6 +6,10 @@ Create a pixel crosshair, preview it over a game and switch designs with a hotke
 
 ![CrosshairVibe editor with a 16×16 crosshair and live appearance controls](screenshots/crosshair-customizer.png)
 
+## Safety and game compatibility
+
+Before using Crosshair-Vibe with any game or application, personally check its current rules, terms of service and anti-cheat policies to confirm that external crosshairs are permitted. Permission for one game or another type of overlay does not imply permission for this tool. If the rules are unclear, contact the publisher or do not use the overlay. Compatibility and freedom from account penalties are not guaranteed. Use at your own risk; the maintainer cannot grant permission on behalf of game publishers.
+
 ## Start from source
 
 1. Install 64-bit [Python 3.12](https://www.python.org/downloads/windows/) with Python on PATH and the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
